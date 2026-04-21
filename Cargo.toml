@@ -1,0 +1,9 @@
+[package]
+name = "lakectl"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+arrow = "58.1.0"
+parquet = { version = "58.1.0", features = ["arrow"] }
+anyhow = "1"
